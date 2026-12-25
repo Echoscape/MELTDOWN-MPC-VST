@@ -22,6 +22,18 @@ Meltdown: a three-stage band-split distortion (34 drive types, feedback, stage F
 
 The same zips can be attached to a GitHub release.
 
+
+## Meltdown Classic (version 1.2.0)
+
+The original Meltdown, kept as its own plugin with the v1.2 skin:
+
+![Meltdown Classic](previews/MeltdownClassic_PERFORM.png)
+
+- [`ECHOSCAPE-Meltdown-Classic-v1.2.0-MPC-Gen1.zip`](dist/classic/ECHOSCAPE-Meltdown-Classic-v1.2.0-MPC-Gen1.zip)
+- [`ECHOSCAPE-Meltdown-Classic-v1.2.0-MPC-Gen2.zip`](dist/classic/ECHOSCAPE-Meltdown-Classic-v1.2.0-MPC-Gen2.zip)
+- [`ECHOSCAPE-Meltdown-Classic-v1.2.0-Windows-CLAP.zip`](dist/classic/ECHOSCAPE-Meltdown-Classic-v1.2.0-Windows-CLAP.zip)
+- [`ECHOSCAPE-Meltdown-Classic-v1.2.0-Windows-VST3.zip`](dist/classic/ECHOSCAPE-Meltdown-Classic-v1.2.0-Windows-VST3.zip)
+
 ## Install on the MPC
 
 Needs MPC OS 3.10.1 or later with External Plugin Support turned on:
