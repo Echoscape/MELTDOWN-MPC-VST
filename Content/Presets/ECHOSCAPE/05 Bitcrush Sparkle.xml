@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Thermal>
+  <App_State>
+    <Parameters>
+      <MKUDustDistoNode_Stage_1_DistortionType unmapped_value="0.151515" mapped_value="5"/>
+      <MKUDustDistoNode_Stage_1_Control1 unmapped_value="0.35" mapped_value="0.35"/>
+      <MKUDustDistoNode_Stage_1_Control2 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_1_Control3 unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUDustDistoNode_Stage_1_Control4 unmapped_value="0.4" mapped_value="0.4"/>
+      <MKUDustDistoNode_Stage_1_Time unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUDustDistoNode_Stage_1_Feedback unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_1_FeedbackEnvFollow unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_1_FeedbackEnvFollowRelease unmapped_value="0.55" mapped_value="0.55"/>
+      <MKUDustDistoNode_Stage_1_InputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_1_InputGainComp unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_1_OutputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_1_MultiBand unmapped_value="1" mapped_value="1"/>
+      <MKUThreeBandSplitterNode_Stage_1_Band1Hz unmapped_value="0.651989" mapped_value="0.651989"/>
+      <MKUThreeBandSplitterNode_Stage_1_Band2Hz unmapped_value="1" mapped_value="1"/>
+      <MKUThreeBandSummerNode_Stage_1_SoloBand unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSummerNode_Stage_1_Refilter unmapped_value="0" mapped_value="0"/>
+      <MKUToneControl_Stage_1_LowShelf unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUToneControl_Stage_1_HighShelf unmapped_value="0.583333" mapped_value="0.583333"/>
+      <MKUMidSideGainNode_Stage_1_SideGain unmapped_value="0.75" mapped_value="0.75"/>
+      <MKUMidSideGainNode_Stage_1_TimeSpreadAmount unmapped_value="0.6" mapped_value="0.6"/>
+      <MKUGainBus_Stage_1_Gain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_DistortionType unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_Control1 unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUDustDistoNode_Stage_2_Control2 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_Control3 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_Control4 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_Time unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUDustDistoNode_Stage_2_Feedback unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_FeedbackEnvFollow unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_FeedbackEnvFollowRelease unmapped_value="0.55" mapped_value="0.55"/>
+      <MKUDustDistoNode_Stage_2_InputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_InputGainComp unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_2_OutputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_2_MultiBand unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_2_Band1Hz unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_2_Band2Hz unmapped_value="1" mapped_value="1"/>
+      <MKUThreeBandSummerNode_Stage_2_SoloBand unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSummerNode_Stage_2_Refilter unmapped_value="0" mapped_value="0"/>
+      <MKUToneControl_Stage_2_LowShelf unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUToneControl_Stage_2_HighShelf unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUMidSideGainNode_Stage_2_SideGain unmapped_value="0.75" mapped_value="0.75"/>
+      <MKUMidSideGainNode_Stage_2_TimeSpreadAmount unmapped_value="0" mapped_value="0"/>
+      <MKUGainBus_Stage_2_Gain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_DistortionType unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_Control1 unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUDustDistoNode_Stage_3_Control2 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_Control3 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_Control4 unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_Time unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUDustDistoNode_Stage_3_Feedback unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_FeedbackEnvFollow unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_FeedbackEnvFollowRelease unmapped_value="0.55" mapped_value="0.55"/>
+      <MKUDustDistoNode_Stage_3_InputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_InputGainComp unmapped_value="0" mapped_value="0"/>
+      <MKUDustDistoNode_Stage_3_OutputGain unmapped_value="0.5" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_3_MultiBand unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_3_Band1Hz unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSplitterNode_Stage_3_Band2Hz unmapped_value="1" mapped_value="1"/>
+      <MKUThreeBandSummerNode_Stage_3_SoloBand unmapped_value="0" mapped_value="0"/>
+      <MKUThreeBandSummerNode_Stage_3_Refilter unmapped_value="0" mapped_value="0"/>
+      <MKUToneControl_Stage_3_LowShelf unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUToneControl_Stage_3_HighShelf unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUMidSideGainNode_Stage_3_SideGain unmapped_value="0.75" mapped_value="0.75"/>
+      <MKUMidSideGainNode_Stage_3_TimeSpreadAmount unmapped_value="0" mapped_value="0"/>
+      <MKUGainBus_Stage_3_Gain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUReverb_Slot2_Size unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUReverb_Slot2_Damping unmapped_value="0.4" mapped_value="0.4"/>
+      <MKUReverb_Slot2_Width unmapped_value="1" mapped_value="1"/>
+      <MKUReverb_Slot2_Freeze unmapped_value="0" mapped_value="0"/>
+      <MKUReverb_Slot2_DryWet unmapped_value="0.2" mapped_value="0.2"/>
+      <MKUReverb_Slot2_OutputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUClickableEnvelope_Envelope1_Rate unmapped_value="0.44" mapped_value="11"/>
+      <MKUClickableEnvelope_Envelope2_Rate unmapped_value="0.52" mapped_value="13"/>
+      <MKUClickableEnvelope_Envelope1_Humanize unmapped_value="0" mapped_value="0"/>
+      <MKUClickableEnvelope_Envelope2_Humanize unmapped_value="0" mapped_value="0"/>
+      <MKUMacroNode_Macro1_Macro unmapped_value="0" mapped_value="0"/>
+      <MKUMacroNode_Macro2_Macro unmapped_value="0" mapped_value="0"/>
+      <MKUInputBus_MainInput_InputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUCompressor_MasterCompressor_Threshold unmapped_value="0.8" mapped_value="-6"/>
+      <MKUCompressor_MasterCompressor_Ratio unmapped_value="0.0555556" mapped_value="3"/>
+      <MKUCompressor_MasterCompressor_Attack unmapped_value="0.45" mapped_value="0.00186491"/>
+      <MKUCompressor_MasterCompressor_Release unmapped_value="0.35" mapped_value="0.147149"/>
+      <MKUCompressor_MasterCompressor_MakeupGain unmapped_value="0.0833333" mapped_value="2"/>
+      <MKUCompressor_MasterCompressor_WetDry unmapped_value="1" mapped_value="1"/>
+      <MKUOutputBus_MainOutput_DryWet unmapped_value="1" mapped_value="1"/>
+      <MKUOutputBus_MainOutput_OutputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUOutputBus_MainOutput_HighpassCutoff unmapped_value="0" mapped_value="30"/>
+      <MKUOutputBus_MainOutput_LowpassCutoff unmapped_value="1" mapped_value="22000"/>
+    </Parameters>
+    <Node_Properties>
+      <MKUDustDistoNode_Stage_1 Bypassed="0" TimeCurrentMapping="0" Control3ModAmount0="0.4000"/>
+      <MKUDustDistoNode_Stage_2 Bypassed="1" TimeCurrentMapping="0"/>
+      <MKUDustDistoNode_Stage_3 Bypassed="1" TimeCurrentMapping="0"/>
+      <MKUClickableEnvelope_Envelope1 Bypassed="0" RateCurrentMapping="1" PointX0="0.0000" PointY0="0.0000" PointX1="0.5000" PointY1="1.0000" ControlPointX1="0.2500" ControlPointY1="0.5000" PointX2="1.0000" PointY2="0.0000" ControlPointX2="0.7500" ControlPointY2="0.5000"/>
+      <MKUClickableEnvelope_Envelope2 Bypassed="0" RateCurrentMapping="1" PointX0="0.0000" PointY0="1.0000" PointX1="1.0000" PointY1="0.0000" ControlPointX1="0.5000" ControlPointY1="0.5000"/>
+      <MKUCompressor_MasterCompressor Bypassed="0"/>
+    </Node_Properties>
+    <Connections>
+      <Connection SourceNode="MKUClickableEnvelope_Envelope1" SourceChannel="EnvelopeOut" DestinationNode="MKUDustDistoNode_Stage_1" DestinationChannel="Control3ModIn0"/>
+    </Connections>
+    <Processor_Group_States>
+      <Stage_1_Effects Bypassed="1" ActiveSlot="0"/>
+      <Stage_2_Effects Bypassed="1" ActiveSlot="0"/>
+      <Stage_3_Effects Bypassed="1" ActiveSlot="0"/>
+      <Slot1 Bypassed="1" ActiveSlot="0"/>
+      <Slot2 Bypassed="0" ActiveSlot="8"/>
+    </Processor_Group_States>
+  </App_State>
+</Thermal>

@@ -1,0 +1,45 @@
+{
+  "name": "Meltdown",
+  "manufacturer": "ECHOSCAPE",
+  "version": "2.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EMlt",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/meltdown-arm32.so",
+  "file64": "VST/meltdown-arm64.so",
+  "description": "Meltdown: a three-stage band-split distortion (34 drive types, feedback, stage FX, tone, width, drawn envelopes and macros) that also plays Thermal presets (.xml).",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT",
+  "knobs": [
+    {
+      "parameter": 133,
+      "label": "Macro 1"
+    },
+    {
+      "parameter": 134,
+      "label": "Macro 2"
+    },
+    {
+      "parameter": 5,
+      "label": "S1 Heat"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 135,
+      "label": "XY Strip"
+    },
+    {
+      "parameter": 125,
+      "label": "Dry/Wet"
+    },
+    {
+      "parameter": 1,
+      "label": "Preset"
+    }
+  ]
+}

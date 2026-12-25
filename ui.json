@@ -1,0 +1,755 @@
+{
+ "kit": {
+  "theme": "mpc-red",
+  "accent": "ffff8c1e"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "S1 DRIVE",
+   "controls": [
+    {
+     "param": "S1 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S1 Heat",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Ctl 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Ctl 3",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Ctl 4",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Drive In",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S1 Auto Gain",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Drive Out",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S1 Time",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Time Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Feedback",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FB Follow",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 FB Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S1 BAND",
+   "controls": [
+    {
+     "param": "S1 Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Band Low",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Band High",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Solo Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Refilter",
+     "widget": "switch"
+    },
+    {
+     "param": "S1 Low Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S1 High Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S1 Side",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S1 Spread",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S1 FX",
+   "controls": [
+    {
+     "param": "S1 FX Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S1 FX A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S1 FX Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S2 DRIVE",
+   "controls": [
+    {
+     "param": "S2 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S2 Heat",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Ctl 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Ctl 3",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Ctl 4",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Drive In",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S2 Auto Gain",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Drive Out",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S2 Time",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Time Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Feedback",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FB Follow",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 FB Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S2 BAND",
+   "controls": [
+    {
+     "param": "S2 Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Band Low",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Band High",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Solo Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Refilter",
+     "widget": "switch"
+    },
+    {
+     "param": "S2 Low Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S2 High Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S2 Side",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S2 Spread",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S2 FX",
+   "controls": [
+    {
+     "param": "S2 FX Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S2 FX A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S2 FX Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S3 DRIVE",
+   "controls": [
+    {
+     "param": "S3 On",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S3 Heat",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Ctl 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Ctl 3",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Ctl 4",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Drive In",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S3 Auto Gain",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Drive Out",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S3 Time",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Time Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Feedback",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FB Follow",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 FB Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S3 BAND",
+   "controls": [
+    {
+     "param": "S3 Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Band Low",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Band High",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Solo Band",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Refilter",
+     "widget": "switch"
+    },
+    {
+     "param": "S3 Low Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S3 High Shelf",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S3 Side",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "S3 Spread",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "S3 FX",
+   "controls": [
+    {
+     "param": "S3 FX Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "S3 FX A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "S3 FX Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "FX SLOTS",
+   "controls": [
+    {
+     "param": "FX1 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "FX1 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "FX2 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MASTER",
+   "controls": [
+    {
+     "param": "Comp",
+     "widget": "switch"
+    },
+    {
+     "param": "Comp Thresh",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Ratio",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Makeup",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Input",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Dry/Wet",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MOD",
+   "controls": [
+    {
+     "param": "Macro 1",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Macro 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "XY Strip",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Strip Path",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 1 Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 1 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Env 1 Human",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env 2 Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 2 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Env 2 Human",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Preset",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Folder",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff06050c",
+  "text": "fffff1e6",
+  "muted": "ffe0a890"
+ }
+}
